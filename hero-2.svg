@@ -1,0 +1,50 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0c1324"/>
+      <stop offset="1" stop-color="#0a0f1b"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" rx="28" fill="url(#bg)"/>
+  <g opacity="0.22" filter="url(#blur)">
+    <circle cx="240" cy="280" r="160" fill="#A78BFA"/>
+    <circle cx="960" cy="180" r="140" fill="#22D3EE"/>
+  </g>
+  <rect x="56" y="56" width="1088" height="608" rx="22" fill="#0c152a" stroke="rgba(255,255,255,0.08)"/>
+  <g transform="translate(86,96)">
+    <rect width="1028" height="120" rx="14" fill="#0e1a33" stroke="rgba(255,255,255,0.08)"/>
+    <rect x="20" y="22" width="200" height="16" rx="8" fill="#1e2a46"/>
+    <rect x="20" y="54" width="300" height="14" rx="7" fill="#1e2a46"/>
+    <rect x="20" y="84" width="180" height="14" rx="7" fill="#1e2a46"/>
+  </g>
+  <g transform="translate(86,236)">
+    <rect width="640" height="398" rx="16" fill="#0e1a33" stroke="rgba(255,255,255,0.08)"/>
+    <g transform="translate(24,24)">
+      <rect width="592" height="100" rx="12" fill="#0f1f3f"/>
+      <rect y="120" width="180" height="240" rx="12" fill="#0f1f3f"/>
+      <rect x="200" y="120" width="180" height="240" rx="12" fill="#0f1f3f"/>
+      <rect x="400" y="120" width="180" height="240" rx="12" fill="#0f1f3f"/>
+      <path d="M 20 60 L 110 40 L 200 70 L 290 50 L 380 80 L 470 60 L 570 66" stroke="url(#g1)" stroke-width="3" fill="none"/>
+    </g>
+  </g>
+  <g transform="translate(746,236)">
+    <rect width="368" height="398" rx="16" fill="#0e1a33" stroke="rgba(255,255,255,0.08)"/>
+    <g transform="translate(22,22)">
+      <rect width="324" height="60" rx="10" fill="#0f213f"/>
+      <rect y="80" width="324" height="60" rx="10" fill="#0f213f"/>
+      <rect y="160" width="324" height="60" rx="10" fill="#0f213f"/>
+      <rect y="240" width="324" height="60" rx="10" fill="#0f213f"/>
+      <rect y="320" width="324" height="36" rx="9" fill="#0f213f"/>
+    </g>
+  </g>
+  <text x="86" y="90" fill="rgba(255,255,255,0.6)" font-family="Inter, Segoe UI, Arial" font-size="14">Automação (mockup)</text>
+  <rect x="56" y="56" width="1088" height="608" rx="22" stroke="rgba(255,255,255,0.08)" fill="none"/>
+</svg>
+
